@@ -1,0 +1,14 @@
+C:\Users\Zms\source\repos\Advance c#\bin\Debug\net8.0\Advance c#.exe
+C:\Users\Zms\source\repos\Advance c#\bin\Debug\net8.0\Advance c#.deps.json
+C:\Users\Zms\source\repos\Advance c#\bin\Debug\net8.0\Advance c#.runtimeconfig.json
+C:\Users\Zms\source\repos\Advance c#\bin\Debug\net8.0\Advance c#.dll
+C:\Users\Zms\source\repos\Advance c#\bin\Debug\net8.0\Advance c#.pdb
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.AssemblyInfoInputs.cache
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.AssemblyInfo.cs
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.csproj.CoreCompileInputs.cache
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.dll
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\refint\Advance c#.dll
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.pdb
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.genruntimeconfig.cache
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\ref\Advance c#.dll
