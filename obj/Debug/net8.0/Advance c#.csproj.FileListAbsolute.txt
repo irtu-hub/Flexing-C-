@@ -12,3 +12,4 @@ C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\refint\Advance c#.dll
 C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.pdb
 C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.genruntimeconfig.cache
 C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\ref\Advance c#.dll
+C:\Users\Zms\source\repos\Advance c#\obj\Debug\net8.0\Advance c#.sourcelink.json
