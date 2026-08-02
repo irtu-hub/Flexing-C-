@@ -889,6 +889,7 @@
 //                "Store below 30°C"
 //            );
 
+
 //            Medicine medicine2 = new Medicine(
 //                "Amoxicillin",
 //                "Amoxicillin Trihydrate",
@@ -1053,7 +1054,7 @@
 
 //    }
 //}
-//class program
+//class Program
 //{
 //    static void Main(string[] args)
 //    {
@@ -1087,27 +1088,980 @@
 //    }
 //}
 
-class program
-{
-    static void Main()
-    {
-        int[][] SubjectMarks =
-        {
-            new int[] { 85, 90, 78 },
-            new int[] { 38, 68, 45, 70 },
-            new int[] { 66 },
-            new int[] { 55, 60 }
-        };
+//class Program
+//{
+//    static void Main()
+//    {
+//        int[][] SubjectMarks =
+//        {
+//            new int[] { 85, 90, 78 },
+//            new int[] { 38, 68, 45, 70 },
+//            new int[] { 66 },
+//            new int[] { 55, 60 }
+//        };
 
-        foreach (int[] studentMark in SubjectMarks)
-        {
-            Console.WriteLine(string.Join(", ", studentMark));
-        }
-        for(int i = 0; i < SubjectMarks.Length; i++)
-        {
-            Console.WriteLine($"Student {i + 1}: {string.Join("\n ", SubjectMarks[i])}");
-        }
-    }
-}
+//        foreach (int[] studentMark in SubjectMarks)
+//        {
+//            Console.WriteLine(string.Join(", ", studentMark));
+//        }
+//        for(int i = 0; i < SubjectMarks.Length; i++)
+//        {
+//            Console.WriteLine($"Student {i + 1}: {string.Join("\n ", SubjectMarks[i])}");
+//        }
+//    }
+//}
+
+//using System.Collections;
+
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+//        ArrayList item = new ArrayList();
+//        item.Add("Apple");
+//        item.Add("10");
+//        item.Add(20);
+//        item.Add(true);
+//        item.Add(10);
+
+//        //for(int i = 0; i < item.Count; i++)
+//        //{
+//        //    Console.WriteLine(item[i].GetType());
+//        //}
+//        foreach (var items in item)
+//        {
+//            Console.WriteLine(items.GetType());
+//        }
+//    }
+//}
+//using System.Collections;
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+
+//        Print(true);
+//        Print(3322.5);
+//        Print(10);
+//        Print("Hello");
+
+//    }
+
+//    static void Print<T>(T value)
+//    {
+
+//        Console.WriteLine(value);
+
+//    }
+//}
+
+//class Pair<T1, T2>
+//{
+//    public T1 First { get; set; }
+//    public T2 Second { get; set; }
+
+//    public void Print()
+//    {
+//        Console.WriteLine($"First: {First}, Second: {Second}");
+//    }
+//}
+
+//class program
+//{
+//    static void Main(string[] args)
+//    {
+
+//        Pair<int, string> medicine = new Pair<int, string>();
+
+//        medicine.First = 1001;
+//        medicine.Second = "Paracetamol";
+//        Pair<string, decimal> product = new Pair<string, decimal>();
+//        product.First = "Invoice-001";
+//        product.Second = 250.75m;
+//        medicine.Print();
+//        product.Print();
+//    }
+
+//}
+
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+//        List<int> names = new List<int>() { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+
+//        for (int i = 0; i < names.Count; i++)
+//        {
+//            if (names[i] % 2 == 0)
+//            {
+//                names.RemoveAt(i);
+//            }
+//        }
+
+//        foreach (var n in names)
+//        {
+//            Console.WriteLine(n);
+
+
+//            //names.Add("Alice");
+//            //names.AddRange(new string[] { "Bob", "Charlie" });
+
+//            //foreach (var name in names)
+//            //{
+//            //    Console.WriteLine(name);
+//            //}
+//            //Console.WriteLine($"Total names: {names.Count}");
+
+//        }
+
+
+//    }
+
+//}
+
+//class Product
+//{
+//    public string Name { get; set; }
+//    public decimal Price { get; set; }
+//}
+
+//class program
+//{
+//    static void Main()
+//    {
+
+//        List<Product> products = new List<Product>()
+//        {
+//            new Product {Name = "Laptop", Price = 99 },
+//            new Product { Name = "Mouse", Price = 25 },
+//            new Product { Name = "Keyboard", Price = 75 },
+//            new Product { Name = "Monitor", Price = 249 },
+//            new Product { Name = "Headphones", Price = 89 }
+//        };
+
+//        foreach (Product product in products)
+//        {
+//            Console.WriteLine($"Product Name:{product.Name}, Product Price:{product.Price}");
+
+//        }
+//        Product foundProduct = null;
+//        string SearchProduct = "Mouse";
+//        foreach (Product product in products)
+//        {
+//            if (product.Name.ToLower() == SearchProduct.ToLower())
+//            {
+//                foundProduct = product;
+//                break;
+//                    }
+
+//        }
+//        Console.WriteLine($"Your product {foundProduct.Name} is found!!");
+
+
+//        string productToRemove = "Keyboard";
+//        Product RemovedProduct = null;
+//        foreach (Product product in products)
+//        {
+//            if (product.Name.ToLower() == productToRemove.ToLower())
+//            {
+//                RemovedProduct = product;
+//                break;
+//            }
+
+
+//        }
+//        products.Remove(RemovedProduct);
+//        Console.WriteLine($"Your requested Product{RemovedProduct.Name} is removed!!");
+//            Console.WriteLine("Updated List");
+//        foreach (Product product in products)
+//        {
+//            Console.WriteLine($"Product Name:{product.Name}, Product Price:{product.Price}");
+
+//        }
+//    }
+//}
+//class Program
+//{
+//    static void Main()
+//    {
+//        Dictionary<string, string> Countries = new Dictionary<string, string>();
+//        Countries.Add("OM", "Oman");
+//        Countries.Add("IN", "India");
+//        Countries.Add("US", "United States");
+//        Console.WriteLine(Countries["OM"]);
+//        Countries.TryGetValue("OM", out string name);
+//        Console.WriteLine(name);
+//    }
+//}
+
+
+//class program
+//{
+//    static void Main()
+//    {
+//        Dictionary<int, string> Students = new Dictionary<int, string>()
+//        {
+//           [101] = "Irteza",
+//           [102] = "rakesh",
+//            [103] = "John",
+//            [104] = "Harry",
+//            [105] = "Abdul"
+//        };
+
+//        Console.WriteLine("Enter User ID");
+//        int ID = Convert.ToInt32(Console.ReadLine());
+//        if (Students.TryGetValue(ID, out string name))
+//        {
+//            Console.WriteLine(name);
+//        }
+//        else
+//        {
+//            Console.WriteLine("Student not found"); 
+//        }
+
+//    }
+//}
+
+//class Product
+//{
+//    public int Id { get; set; }
+//    public string Name { get; set; } = "";
+//    public decimal Price { get; set; }
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Dictionary<int, Product> products = new Dictionary<int, Product>()
+//        {
+//            [0] = new Product { Id = 100, Name = "Dettol", Price = 60 },
+//            [1] = new Product { Id = 101, Name = "Fry", Price = 100 },
+//            [2] = new Product { Id = 102, Name = "Luxor", Price = 150 },
+//            [3] = new Product { Id = 103, Name = "Santhoor", Price = 120 },
+//        };
+//        int ID = Convert.ToInt32(Console.ReadLine());
+
+//        foreach (Product product in products.Values )
+//        {
+//            if (product.Id == ID)
+//            {
+//                Console.WriteLine(product.Name);
+//            }
+
+
+
+
+//    }
+//}
+
+//class Program
+// {
+//    static void Main(string[] args)
+//    {
+//        HashSet<int> values = new HashSet<int>();
+//        values.Add(10);
+//        values.Add(20);
+//        values.Add(10);
+//        values.Add(30);
+//        values.Add(20);
+//        Console.WriteLine(values.Count());
+//        foreach (int value in values)
+//        {
+//            Console.WriteLine(value);
+//        }
+//    }
+// }
+
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+//        Console.WriteLine("enter 10 names");
+//        HashSet<string> names = new HashSet<string>();
+//        for (int i = 1; i <= 10; i++)
+//        {
+
+//            names.Add(Console.ReadLine());
+//        }
+//        foreach (string name in names)
+//        {
+//            Console.WriteLine(name);
+//        }
+
+//    }
+//}
+//using System;
+//using System.Collections.Generic;
+
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+//        Console.WriteLine("Please enter 10 unique names:");
+
+//        HashSet<string> names = new HashSet<string>();
+
+//        while (names.Count < 10)
+//        {
+//            Console.Write($"Name {names.Count + 1}: ");
+//            string input = Console.ReadLine();
+
+//            if (!string.IsNullOrWhiteSpace(input))
+//            {
+//                names.Add(input);
+//            }
+//        }
+
+//        Console.WriteLine("\nHere is your list of unique names:");
+//        foreach (string name in names)
+//        {
+//            Console.WriteLine(name);
+//            Console.ReadLine();
+//        }
+//    }
+//}
+//class Patient
+//{
+//    public string NationalId { get; set; } = "";
+//    public string Name { get; set; } = "";
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        HashSet<string> NRegdIds = new HashSet<string>();
+//        List<Patient> patient = new List<Patient>();
+
+//        bool Again = true;
+//        while (Again)
+//        {
+//            Console.WriteLine("Enter National ID");
+//            string ID = Console.ReadLine();
+
+//            if (NRegdIds.Add(ID))
+//            {
+
+//                NRegdIds.Add(ID);
+//                Console.WriteLine("enter patient name");
+//                string name = Console.ReadLine();
+
+//                patient.Add(new Patient() { NationalId = ID, Name = name });
+
+
+//            }
+//            else
+//            {
+//                Console.WriteLine("Duplicate patient registration detected.");
+
+//            }
+//            Again = again();
+//        }
+
+//    }
+
+//        //HashSet<Patient> list = new HashSet<Patient>()
+//        //{ new Patient(){NationalId= "om545", Name = "Khalid" },
+//        //{new Patient() {NationalId = "om556", Name = "Asim" } 
+//        public static bool again()
+//    { 
+
+//        Console.WriteLine("want to add more Patients");
+//        if (Console.ReadLine() == "yes")
+//        {
+//            return true;
+
+//        }
+//        else return false;
+//    }
+
+
+//    }
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Queue<string> names = new Queue<string>();
+//        names.Enqueue("Ali");
+//        names.Enqueue("John");
+//        names.Enqueue("Owais");
+//        names.Enqueue("Koushik");
+
+//        while (names.Count > 0)
+//        {
+//            names.Dequeue();
+//            Console.WriteLine("Remaining names");
+//            foreach (var name in names)
+//            {
+//                Console.WriteLine(name);
+//            }
+//        }
+
+
+//    }
+//}
+
+//class Patient
+//{
+//    public int TokenNumber { get; set; }
+//    public string Name { get; set; } = "";
+//}
+
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+//        Queue<string> patient = new Queue<string>();
+//        patient.Enqueue("Ali");
+//        patient.Enqueue("John");
+//        patient.Enqueue("Owais");
+//        patient.Enqueue("Koushik");
+//        while (patient.Count > 0)
+//        {
+//            string currentPatient = patient.Dequeue();
+//            Console.WriteLine($"Patient {currentPatient}, it's your turn.");
+
+//            if (patient.TryPeek(out string nextPatient))
+//            {
+//                Console.WriteLine($"Next Patient, please get ready: {nextPatient}");
+//            }
+//            else
+//            {
+//                Console.WriteLine("No more patients waiting in queue.");
+//            }
+
+//            Console.ReadLine();
+//            Console.WriteLine();
+//        }
+//    }
+//}
+
+//delegate void MessagePrinter(string message);
+
+//class printing
+//{
+//    public static void PrintUpper(string message)
+//    {
+//        Console.WriteLine(message.ToUpper());
+//    }
+
+//    public static void PrintLower(string message) { Console.WriteLine(message.ToLower()); }
+
+//}
+//class Program
+//{
+
+//    static void Main(string[] args)
+//    {
+//        MessagePrinter print = printing.PrintUpper;
+//        print("bombing in house is dangerous");
+//        print = printing.PrintLower;
+//        print("OK BUT WHAT SHOULD I DO? I HAD TO FART THOUGH");
+
+
+//    }
+//}
+
+
+//delegate double Calculation(double a, double b);
+//class Program
+//{
+//    static double Add(double a, double b) { return a + b; }
+//    static double Subtract(double a, double b) { return a - b; }
+//    static double Multiply(double a, double b) {return a * b; }
+//    static double Divide(double a, double b) { return (a / b); }
+
+//    static void Main(string[] args)
+//    {
+//        Calculation calculate = Add;
+//        Console.WriteLine(calculate(5, 9));
+//        calculate = Subtract;
+//        Console.WriteLine(calculate(500, 92));
+//        calculate = Multiply; 
+//        Console.WriteLine(calculate(56, 65));
+//        calculate = Divide;
+//        Console.WriteLine(calculate(65564, 46));
+//    }
+
+
+//}
+
+//using System.Net.Http.Headers;
+
+//delegate decimal SalaryOperation(decimal salary);
+
+//class Program
+//{
+//    static decimal AddBonus(decimal amount)
+//    { return amount + amount * 0.1m; }
+
+//    static decimal DeductTax(decimal amount)
+//    {
+//        return amount - amount * 0.05m;
+//    }
+
+//    static decimal ApplyInsurance(decimal amount)
+//    {
+//        return amount + 2000;
+//    }
+
+//    static void Main()
+//    {
+//        static void ProcessSalary(SalaryOperation operation, decimal salary)
+//        {
+//            Console.WriteLine(operation(salary));
+//        }
+
+//        ProcessSalary(AddBonus, 100000);
+//        ProcessSalary(DeductTax, 250000);
+//        ProcessSalary(ApplyInsurance, 50000);
+//    }
+//}
+
+//class Program
+//{
+//     static int Add(int x, int y)
+//    { return x + y; }
+
+//   static int Sub(int x, int y) { return x - y; }
+//    static void Main()
+//    {
+
+
+//        Func<int, int, int> calc = Add;
+
+//        Console.WriteLine(calc(5, 6));
+
+//        calc = Sub;
+//        Console.WriteLine(calc(20, 8));
+
+//    }
+//}
+
+//class Employee
+//{
+//    public string Name { get; set; } = "";
+//    public decimal Salary { get; set; }
+//}
+
+//class Program
+//{
+//    static decimal AddBonus(Employee emp)
+//    { return emp.Salary + (emp.Salary * 0.1m); }
+
+//    static decimal DeductTax(Employee emp)
+//    {
+//        return emp.Salary - emp.Salary * 0.05m;
+//    }
+
+//    static decimal ApplyInsurance(Employee emp)
+//    {
+//        return emp.Salary + 2000;
+//    }
+
+//    static void Main()
+//    {
+//        static void Process(Employee employee, Func<Employee, decimal> calculation)
+//        {
+//            decimal result = calculation(employee);
+
+//            Console.WriteLine($"{employee.Name}: {result}");
+//        }
+
+//        Employee emp1 = new Employee() { Name = "saddam", Salary = 44000 };
+//        Employee emp2 = new Employee() { Name = "bahadur", Salary = 95000 };
+//        Process(emp1, AddBonus);
+//        Process (emp2, DeductTax);
+//    }
+
+
+
+//}
+
+
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+//        Func<int, int> cube = x => x * x * x;
+//        Console.WriteLine($"Cube of 4 is {cube(4)}");
+
+//    }
+//}
+
+//Func<int, int, int> max = (a, b) =>
+//{
+//    if (a > b)
+//        return a;
+
+//    return b;
+//};
+
+//Console.WriteLine(max(50, 100));
+//Console.WriteLine(max(85, 1000));
+
+//class Product
+//{
+//    public string Name { get; set; } = "";
+//    public decimal Price { get; set; }
+//}
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+//        Func<Product, bool> isExpensive = p => p.Price > 100;
+//        Product p1 = new Product()
+//        {
+//            Name = "Santoor",
+//            Price = 100
+//        };
+
+//        Product p2 = new Product() { Name = "Lux", Price = 130 };
+
+//        Console.WriteLine(isExpensive(p1));
+//        Console.WriteLine(isExpensive(p2));
+//    }
+
+//}
+//using System.Linq;
+
+//List<int> numbers = new()
+//{
+//    10,20,30,40,50,60
+//};
+
+//var result = numbers.Where(n => n > 30);
+//foreach (var number in result)
+//{
+//    Console.WriteLine(number);
+//}
+
+
+//class Student
+//{
+//    public string Name { get; set; } = "";
+//    public int Marks { get; set; }
+//}
+//class Program
+//{
+//    static void Main()
+//    {
+//        List<Student> list = new List<Student>()
+//        {
+//            new Student() { Name = "Koushik", Marks = 85 },
+//            new Student() { Name = "Irteza", Marks = 99 },
+//            new Student() { Name = "Ayush", Marks = 70 },
+//            new Student() { Name = "Aamish", Marks = 95 },
+//            new Student() { Name = "Sundar", Marks = 55 },
+//        };
+
+//        var result = list.Where(marks => marks.Marks >= 60).Select(s => s.Name);
+
+//        foreach (var student in result)
+//        {
+//            Console.WriteLine(student);
+
+//        }
+
+
+
+
+
+//    }
+//}
+
+//class Product
+//{
+//    public string Name { get; set; } = "";
+//    public decimal Price { get; set; }
+//}
+
+//class Program
+//{
+//    static void Main(string[] args)
+//    {
+//        List<Product> products = new List<Product>()
+//        {
+//            new Product() { Name = "Laptop", Price = 1200 },
+//            new Product() { Name = "Mouse", Price = 25 },
+//            new Product() { Name = "Keyboard", Price = 75 },
+//            new Product() { Name = "Monitor", Price = 249 },
+//            new Product() { Name = "Headphones", Price = 89 }
+//        };
+
+
+//        var result = products.Where(p => p.Price > 100).OrderByDescending(p => p.Price).Select(p => p.Name);
+//        foreach (var product in result)
+//        {
+//            Console.WriteLine(product);
+//        }
+//    }
+//}
+
+//class Program
+//{
+//    static void Print(IEnumerable<int> nums)
+//    {
+//        foreach (var num in nums)
+//        {
+//            Console.WriteLine(num);
+//        }
+//    }
+//    static void Main()
+//    {
+//        List<int> numbers = new()
+//        {
+//            10,20,30,40,50
+//        };
+
+//        int[] Array = [ 60, 70, 80, 90, 100 ];
+
+//        Print(numbers);
+//        Print(Array);
+//    }
+
+
+
+//    }
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        List<string> names = new()
+//        {
+//    "Ali",
+//    "Sara",
+//    "John",
+//    "Ahmed"
+//        };
+//        var result = names.Where(n => n.StartsWith("A"));
+//        Console.WriteLine("Before foreach");
+//        names.Add("Ansari");
+//        foreach (var name in result)
+//        {
+//            Console.WriteLine(name);
+//        }
+
+//    }
+//}
+
+//class Product
+//{
+//    public string Name { get; set; } = "";
+//    public decimal Price { get; set; }
+//}
+
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        List<Product> products = new List<Product>()
+//        {
+//            new Product() { Name = "Laptop", Price = 1200 },
+//            new Product() { Name = "Mouse", Price = 25 },
+//            new Product() { Name = "Keyboard", Price = 75 },
+//            new Product() { Name = "Monitor", Price = 249 },
+//            new Product() { Name = "Headphones", Price = 89 }
+//        };
+
+//        IEnumerable<Product> expensive =
+//            products.Where(p => p.Price > 100);
+
+//        foreach (var product in expensive)
+//        {
+//            Console.WriteLine(product.Name);
+//        }
+
+//        Console.WriteLine("Adding a new product...");
+
+//        products.Add(new Product() { Name = "Smartphone", Price = 800 });
+//        foreach(var product in expensive)
+//        {
+//            Console.WriteLine(product.Name);
+//        }
+//    }
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Stack<int> numbers = new Stack<int>();
+//        numbers.Push(10);
+//        numbers.Push(20);
+//        numbers.Push(30);
+//        Console.WriteLine(numbers.Pop());
+//        Console.WriteLine(numbers.Peek());
+
+//    }
+//}
+
+
+//namespace School
+//{
+//    class Student
+//    {
+//    }
+
+//    class Program
+//    {
+//        static void Main()
+//        {
+//            Student student = new Student();
+//        }
+
+//    }
+//}
+
+//namespace Company.HR
+//{ 
+//    class Employee
+//    {
+//        public string Name { get; set; } = "";
+//        public int Id { get; set; }
+//    }
+//}
+
+
+
+//namespace Company.Sales
+//{
+//    class Employee
+//    {
+//        public string Name { get; set; } = "";
+//        public int Id { get; set; }
+//    }
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Company.HR.Employee hrEmployee = new Company.HR.Employee() { Name = "Alice", Id = 1 };
+//        Company.Sales.Employee salesEmployee = new Company.Sales.Employee() { Name = "Bob", Id = 2 };
+//        Console.WriteLine($"HR Employee: {hrEmployee.Name}, ID: {hrEmployee.Id}");
+//        Console.WriteLine($"Sales Employee: {salesEmployee.Name}, ID: {salesEmployee.Id}");
+//    }
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Student student1 = new Student("Ali", 85);
+//        Student student2 = new Student("Ali", 85);
+
+//        Console.WriteLine(student1 == student2);
+
+
+//    }
+//    public record Student(string Name, int Marks);
+
+//}
+
+//public record Car(
+//    string Brand,
+//    int Year
+//);
+//class Program
+//{
+//    static void Main()
+//    {
+//        Car car1 = new Car("Toyota", 2020);
+
+//        Car car2 = car1 with { Year = 2021 };
+
+//        Console.WriteLine($"Car 1: {car1.Brand}, Year: {car1.Year}");
+//        Console.WriteLine($"Car 2: {car2.Brand}, Year: {car2.Year}");
+//    }
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Stack<int> numbers = new Stack<int>();
+//        numbers.Push(10);
+//        numbers.Push(20);
+//        numbers.Push(30);
+//        numbers.Pop();
+//        foreach (var number in numbers)
+//        {
+//            Console.WriteLine(number);
+//        }
+
+
+//    }
+//}
+
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Stack<string> technology = new Stack<string>();
+//        technology.Push("Chrome");
+//        technology.Push("Youtube");
+//        technology.Push("Github");
+
+//        while (technology.Count > 0)
+//        {
+//            Console.WriteLine($"Current top item: {technology.Peek()}");
+//            technology.Pop();
+//        }
+//    }
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+
+//        Console.WriteLine("Enter a string to reverse:");
+//        string input = Convert.ToString(Console.ReadLine());
+//        string result = ReverseString(input);
+//        Console.WriteLine(result);
+//        static string ReverseString(string text)
+//        {
+//            Stack<char> charStack = new Stack<char>();
+
+
+
+//            foreach (char c in text)
+//            {
+//                charStack.Push(c);
+//            }
+//            // Stack<string> reversed = new Stack<string>(); 
+
+//            //while (charStack.Count > 0)
+//            //{
+//            //    reversed.Push(charStack.Pop().ToString());
+
+//            //}
+
+//            string result = string.Join("", charStack);
+
+
+//            return result;
+
+//        }
+
+
+//    }
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        var AnOb = new { Name = "Ali", Age = 25, Country = "India" };
+//        Console.WriteLine($"Name: {AnOb.Name}, Age: {AnOb.Age}, Country: {AnOb.Country}");
+//    }
+//}
+
 
 
